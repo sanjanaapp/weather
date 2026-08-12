@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyWatch | Weather</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+    <div class="logo">
+        <span>☀️</span>
+        SkyWatch
+    </div>
+
+    <nav>
+        <a href="index.html" class="active">Home</a>
+        <a href="forecast.html">Forecast</a>
+        <a href="places.html">Places</a>
+    </nav>
+</header>
+
+<main class="container">
+
+    <section class="hero">
+        <div class="hero-text">
+            <p class="greeting">Hello 👋</p>
+
+            <h1>Check the weather<br>anywhere, anytime.</h1>
+
+            <p class="subtitle">
+                Get real-time weather information and forecasts
+                for any city around the world.
+            </p>
+
+            <div class="search-box">
+                <input
+                    type="text"
+                    id="cityInput"
+                    placeholder="Search for a city..."
+                >
+                <button onclick="searchWeather()">Search</button>
+            </div>
+
+            <div class="popular">
+                <span>Popular:</span>
+                <button onclick="loadCity('London')">London</button>
+                <button onclick="loadCity('New York')">New York</button>
+                <button onclick="loadCity('Tokyo')">Tokyo</button>
+                <button onclick="loadCity('Paris')">Paris</button>
+                <button onclick="loadCity('Sydney')">Sydney</button>
+            </div>
+        </div>
+
+        <div class="weather-card" id="weatherCard">
+
+            <div class="loading">
+                Loading weather...
+            </div>
+
+        </div>
+    </section>
+
+    <section class="info-section">
+
+        <h2>Why SkyWatch?</h2>
+
+        <div class="feature-grid">
+
+            <div class="feature-card">
+                <div class="feature-icon">🌍</div>
+                <h3>Any City</h3>
+                <p>
+                    Search for weather conditions in cities
+                    around the world.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">⚡</div>
+                <h3>Real-Time Data</h3>
+                <p>
+                    Weather information is retrieved directly
+                    from a live weather API.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">📅</div>
+                <h3>5-Day Forecast</h3>
+                <p>
+                    See upcoming weather conditions and
+                    temperatures for the next five days.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>Weather data powered by Open-Meteo</p>
+</footer>
+
+<script src="app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>SkyWatch | Places</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header class="navbar">
+
+    <div class="logo">
+        <span>☀️</span>
+        SkyWatch
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="forecast.html">Forecast</a>
+        <a href="places.html" class="active">Places</a>
+    </nav>
+
+</header>
+
+<main class="page-container">
+
+    <div class="places-header">
+
+        <div>
+
+            <h1>Saved Places</h1>
+
+            <p>
+                Quickly check the weather in your favorite cities.
+            </p>
+
+        </div>
+
+        <button
+            class="add-button"
+            onclick="showAddPlace()"
+        >
+            + Add Place
+        </button>
+
+    </div>
+
+    <div id="addPlaceBox" class="add-place-box hidden">
+
+        <input
+            id="placeInput"
+            type="text"
+            placeholder="Enter city name..."
+        >
+
+        <button onclick="addPlace()">
+            Add
+        </button>
+
+    </div>
+
+    <div id="placesContainer">
+
+        <div class="loading">
+            Loading places...
+        </div>
+
+    </div>
+
+</main>
+
+<footer>
+    <p>Weather data powered by Open-Meteo</p>
+</footer>
+
+<script src="app.js"></script>
+
+</body>
+
+</html>
